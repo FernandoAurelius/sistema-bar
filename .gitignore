@@ -1,0 +1,40 @@
+# Diretórios e arquivos do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ambientes virtuais
+env/
+venv/
+env/
+
+# Ferramentas de desenvolvimento
+idea/
+vscode/
+mypy_cache/
+pytest_cache/
+htmlcov/
+
+# Arquivos de cobertura de testes
+coverage
+coverage.xml
+
+# Arquivos temporários do sistema operacional
+DS_Store
+Thumbs.db
+
+# Arquivos de log e banco de dados local
+*.log
+*.sqlite3
+
+# Arquivos compactados ou gerados
+*.zip
+*.tar.gz
+dist/
+build/
+
+# Outros específicos do projeto
+*.lock
+*.idea
+.idea/*
